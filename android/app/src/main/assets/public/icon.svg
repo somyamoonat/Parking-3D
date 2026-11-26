@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Parking Bench App Icon">
+  <rect width="512" height="512" rx="112" fill="#EBE4D8"/>
+  <!-- Warm oak tray -->
+  <rect x="64" y="64" width="384" height="384" rx="56" fill="#C49A6C" stroke="#8C6239" stroke-width="12"/>
+  <!-- Dark slate interior -->
+  <rect x="92" y="92" width="328" height="328" rx="34" fill="#23201D"/>
+  <!-- Subtle 3x3 slate stall grooves -->
+  <g stroke="#36312C" stroke-width="4" opacity="0.7">
+    <line x1="201" y1="98" x2="201" y2="414"/>
+    <line x1="311" y1="98" x2="311" y2="414"/>
+    <line x1="98" y1="201" x2="414" y2="201"/>
+    <line x1="98" y1="311" x2="414" y2="311"/>
+  </g>
+  <!-- East F3 Exit Gate Gap -->
+  <rect x="404" y="210" width="52" height="92" rx="10" fill="#EBE4D8"/>
+  <path d="M352 256H438M414 232L438 256L414 280" fill="none" stroke="#1D7A4C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Vertical navy blocker SUV -->
+  <rect x="116" y="116" width="68" height="170" rx="18" fill="#2F4A6D" stroke="#1A2B42" stroke-width="6"/>
+  <rect x="128" y="146" width="44" height="72" rx="10" fill="#DCE5EE" opacity="0.88"/>
+  <!-- Crimson Red Hero GT Coupe on Row 3 -->
+  <rect x="126" y="218" width="212" height="76" rx="22" fill="#A61C22" stroke="#6E1014" stroke-width="6"/>
+  <rect x="176" y="231" width="96" height="50" rx="13" fill="#2A2623" opacity="0.9"/>
+  <rect x="190" y="236" width="66" height="40" rx="9" fill="#E8EEF4" opacity="0.55"/>
+  <!-- Headlights -->
+  <rect x="328" y="229" width="7" height="14" rx="3" fill="#FFF7DF"/>
+  <rect x="328" y="269" width="7" height="14" rx="3" fill="#FFF7DF"/>
+</svg>

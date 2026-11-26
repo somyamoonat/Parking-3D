@@ -1,0 +1,12 @@
+{
+  "appId": "com.parkingbench.race",
+  "appName": "Parking Bench",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#EBE4D8",
+    "allowMixedContent": false
+  }
+}
